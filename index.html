@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ummul Mu'minin - The Complete Soft Beige Gallery</title>
+    <style>
+        /* 1. SETUP BASE AESTHETIC */
+        body, html {
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcf8f2; 
+            scroll-behavior: smooth;
+        }
+
+        .main-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 80px 40px;
+            box-sizing: border-box;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Hiasan Latar Belakang (Soft & Blurred) */
+        .decoration-circle {
+            position: absolute;
+            background: #e3d5ca;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.35;
+            z-index: 1;
+        }
+
+        .circle-1 { width: 500px; height: 500px; top: -100px; left: -100px; }
+        .circle-2 { width: 600px; height: 600px; bottom: 10%; right: -150px; }
+        .circle-3 { width: 300px; height: 300px; top: 40%; left: 50%; transform: translateX(-50%); }
+
+        /* 2. TYPOGRAPHY */
+        .header-section {
+            text-align: center;
+            margin-bottom: 60px;
+            z-index: 10;
+        }
+
+        .title {
+            color: #8c7b6c;
+            font-size: 42px;
+            font-weight: 300;
+            letter-spacing: 4px;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            color: #a99988;
+            font-size: 18px;
+            font-weight: 400;
+            margin-top: 10px;
+            letter-spacing: 1px;
+            font-style: italic;
+        }
+
+        /* 3. LAYOUT NAMA-NAMA (Grid System) */
+        .names-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            width: 100%;
+            max-width: 1200px;
+            z-index: 10;
+        }
+
+        /* 4. THE SOFT BEIGE GLASS CARD */
+        .glass-card {
+            padding: 35px;
+            border-radius: 25px;
+            color: #5e503f;
+            text-align: left;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+
+            /* EFEK GLASSMORPHISM */
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            
+            /* SOFT BEIGE GLOW SHADOW */
+            box-shadow: 0 15px 35px rgba(227, 213, 202, 0.25);
+        }
+
+        /* Efek Hover (Menyala Cantik) */
+        .glass-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.5);
+            box-shadow: 0 20px 45px rgba(212, 163, 115, 0.25);
+            border-color: rgba(212, 163, 115, 0.4);
+        }
+
+        .card-number {
+            font-size: 12px;
+            color: #d4a373;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.7;
+        }
+
+        .card-name {
+            font-size: 22px;
+            font-weight: 600;
+            margin: 0 0 12px;
+            letter-spacing: 0.5px;
+            color: #746455;
+        }
+
+        .card-desc {
+            font-size: 14.5px;
+            line-height: 1.7;
+            margin: 0;
+            opacity: 0.85;
+            font-weight: 400;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 80px;
+            color: #a99988;
+            font-size: 14px;
+            z-index: 10;
+            opacity: 0.6;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="decoration-circle circle-1"></div>
+        <div class="decoration-circle circle-2"></div>
+        <div class="decoration-circle circle-3"></div>
+
+        <div class="header-section">
+            <h1 class="title">Ummul Mu'minin</h1>
+            <p class="subtitle">Ibunda kaum beriman, cahaya teladan bagi dunia</p>
+        </div>
+
+        <div class="names-grid">
+            <div class="glass-card">
+                <div class="card-number">01. Al-Kubra</div>
+                <h3 class="card-name">Khadijah binti Khuwailid</h3>
+                <p class="card-desc">Cinta sejati Rasulullah SAW, wanita pertama yang beriman, pilar kekuatan Rasulullah SAW di awal dakwah.</p>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-number">02. Al-Karimah</div>
+                <h3 class="card-name">Saudah binti Zam'ah</h3>
+                <p class="card-desc">Sosok yang memiliki kelapangan hati luar biasa dan membawa kedamaian di rumah tangga Nabi.</p>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-number">03. As-Siddiqah</div>
+                <h3 class="card-name">Aisyah binti Abu Bakar</h3>
+                <p class="card-desc">Mutiara ilmu, guru bagi para sahabat, dan perawi ribuan hadits penuntun umat.</p>
+            </div>
+            
+            <div class="glass-card">
+                <div class="card-number">04. Al-Hafizah</div>
+                <h3 class="card-name">Hafshah binti Umar</h3>
+                <p class="card-desc">Wanita cerdas yang dipercaya menjaga naskah asli mushaf Al-Qur'an pertama.</p>
+            </div>
+            
+            <div class="glass-card">
+                <div class="card-number">05. Ummul Masakin</div>
+                <h3 class="card-name">Zainab binti Khuzaimah</h3>
+                <p class="card-desc">Mendapat julukan "Ibu kaum miskin" karena kedermawanannya yang tanpa batas.</p>
+            </div>
+            
+            <div class="glass-card">
+                <div class="card-number">06. Al-Hakimah</div>
+                <h3 class="card-name">Ummu Salamah</h3>
+                <p class="card-desc">Wanita berparas cantik yang memiliki kebijaksanaan politik dan saran yang sangat jitu.</p>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-number">07. Al-Abidah</div>
+                <h3 class="card-name">Zainab binti Jahsy</h3>
+                <p class="card-desc">Ahli ibadah yang tekun, tangannya rajin bekerja untuk kemudian disedekahkan semuanya.</p>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-number">08. Al-Barakah</div>
+                <h3 class="card-name">Juwayriyah binti al-Harits</h3>
+                <p class="card-desc">Kehadirannya menjadi berkah besar yang membebaskan ratusan kaumnya dari tawanan.</p>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-number">09. As-Sabirah</div>
+                <h3 class="card-name">Ramlah binti Abu Sufyan</h3>
+                <p class="card-desc">Teladan dalam keteguhan iman, rela berhijrah jauh demi mempertahankan keyakinannya.</p>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-number">10. Ash-Shafiyyah</div>
+                <h3 class="card-name">Safiyyah binti Huyayy</h3>
+                <p class="card-desc">Sosok shalihah yang sangat santun, jujur, dan memiliki akhlak yang sangat mulia.</p>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-number">11. Al-Mubarakah</div>
+                <h3 class="card-name">Maimunah bintial-Harits</h3>
+                <p class="card-desc">Istri terakhir yang dinikahi Nabi, dikenal sangat rajin menyambung tali silaturahmi.</p>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-number">12. Al-Qibtiyya</div>
+                <h3 class="card-name">Maria al-Qibtiyya</h3>
+                <p class="card-desc">Ibunda dari putra Nabi (Ibrahim), wanita yang lembut dan penuh ketaatan dari tanah Mesir.</p>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Crafted with Love for Alya Rafena
+        </div>
+    </div>
+
+</body>
+</html>
